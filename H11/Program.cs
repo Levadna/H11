@@ -1,6 +1,4 @@
-﻿using System.Xml.Linq;
-
-namespace H11
+﻿namespace H11
 {
     public class Hero
     {
